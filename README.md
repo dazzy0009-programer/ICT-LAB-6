@@ -1,2 +1,2 @@
-# ICT-LAB-6
+# ICT-LAB-iqra ahsan
 this is my first repository
